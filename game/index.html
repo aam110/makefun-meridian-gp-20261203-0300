@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Meridian Grand Prix — 5 circuits, 12 rivals, 3 championships</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <div id="stage">
+    <canvas id="game" width="960" height="720"></canvas>
+    <div id="callouts"></div>
+    <div id="lights"></div>
+    <div id="banner"></div>
+    <div id="menu">
+      <div class="menu-card">
+        <h1>MERIDIAN GRAND PRIX</h1>
+        <p class="tag">5 circuits &middot; 12 rivals &middot; 3 championships</p>
+        <div class="menu-row" id="champ-row"></div>
+        <div class="menu-grid" id="track-grid"></div>
+        <button id="start-btn">START RACE</button>
+        <p class="keys">Arrows / WASD — drive &nbsp;·&nbsp; Space — Nitro &nbsp;·&nbsp; 1/2/3 — Nitro / Shield / Repair &nbsp;·&nbsp; P — pause &nbsp;·&nbsp; M — sound</p>
+      </div>
+    </div>
+    <div id="results"></div>
+  </div>
+  <aside id="panel">
+    <div class="p-top"><span id="p-champ">PRO SERIES</span><span id="p-round">R3/5</span></div>
+    <div class="p-track" id="p-track">MERIDIAN BAY CIRCUIT</div>
+    <div class="p-pos"><span id="p-posbig">P12</span><span id="p-posof">/ 12</span></div>
+    <div class="p-tower" id="p-tower"></div>
+    <div class="p-lap"><span class="lbl">LAP</span><span id="p-lap">1/3</span></div>
+    <div class="p-speed"><span id="p-speed">0</span><span class="unit">km/h</span></div>
+    <canvas id="minimap" width="280" height="110"></canvas>
+    <div class="p-sectors" id="p-sectors"></div>
+    <div class="p-gaps" id="p-gaps"></div>
+    <div class="p-slip" id="p-slip">SLIPSTREAM —</div>
+    <div class="p-meters">
+      <div class="meter"><span>TYRES</span><div class="bar"><i id="m-tyre" style="width:100%"></i></div><b id="m-tyre-v">100%</b></div>
+      <div class="meter"><span>FUEL</span><div class="bar"><i id="m-fuel" style="width:100%"></i></div><b id="m-fuel-v">100%</b></div>
+    </div>
+    <div class="p-power" id="p-power"></div>
+    <div class="p-stand" id="p-stand"></div>
+    <div class="p-legend" id="p-legend"></div>
+  </aside>
+</div>
+<script src="src/tracks.js"></script>
+<script src="src/cars.js"></script>
+<script src="src/render.js"></script>
+<script src="src/hud.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/shots.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
